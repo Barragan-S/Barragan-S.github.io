@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://barragan-s.github.io/al-folio/sitemap.xml
+Sitemap: https://barragan-s.github.io/sitemap.xml
