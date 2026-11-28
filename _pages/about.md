@@ -14,7 +14,7 @@ profile:
     <p>California, United States</p>
 
 selected_papers: false
-social: false
+social: true
 
 announcements:
   enabled: false
