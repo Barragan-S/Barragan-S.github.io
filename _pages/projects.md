@@ -2,64 +2,78 @@
 layout: page
 title: Research
 permalink: /projects/
-description: Selected research experiences and scientific projects.
+description: Exploring the intersection of engineering, biology, and translational medicine.
 nav: true
 nav_order: 1
-display_categories: [work, fun]
-horizontal: false
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
+<style>
+  .research-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin: 30px 0;
+  }
+
+  .research-card {
+    border: 1px solid var(--global-divider-color, #888);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+  }
+
+  .research-card:hover {
+    transform: translateY(-4px);
+  }
+
+  .research-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    background: white;
+    padding: 20px;
+  }
+
+  .research-card-content {
+    padding: 20px;
+  }
+
+  @media (max-width: 600px) {
+    .research-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+## Selected Research Experiences
+
+<div class="research-grid">
+
+  {% assign research = site.projects | where: "category", "research" | sort: "importance" %}
+
+  {% for project in research %}
+    <div class="research-card">
+      <a href="{{ project.url | relative_url }}" style="color: inherit; text-decoration: none;">
+        {% if project.img %}
+          <img src="{{ project.img | relative_url }}" alt="{{ project.title }}">
+        {% endif %}
+        <div class="research-card-content">
+          <h3>{{ project.title }}</h3>
+          <p><strong>{{ project.institution }}</strong></p>
+          <p>{{ project.description }}</p>
+          <span style="color: var(--global-theme-color);">Explore research →</span>
+        </div>
+      </a>
     </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
   {% endfor %}
 
-{% else %}
-
-<!-- Display projects without categories -->
-
-{% assign sorted_projects = site.projects | sort: "importance" %}
-
-  <!-- Generate cards for each project -->
-
-{% if page.horizontal %}
-
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
 </div>
+
+## Additional Research Experience
+
+- **Institute of Applied Nanotechnology (INA)** — Research and Development
+- **Tecnológico de Monterrey** — Core Lab Genomics
+
+## Specialized Technical Training
+
+- **MIT.nano — Massachusetts Institute of Technology** — Micro/Nanofabrication Training
