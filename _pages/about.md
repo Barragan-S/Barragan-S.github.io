@@ -64,7 +64,7 @@ Currently, I conduct research in the Peter Yang Lab at Stanford University, wher
 
 <div style="clear: both; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin: 25px 0 35px;">
 
-  {% assign institutions = "Stanford|Stanford University,BWH|Harvard Medical School,tum|Technical University of Munich,MCQST|MCQST,MIT nano|MIT.nano,wyss|Wyss Institute,BIDMC|BIDMC,Ted de Monterrey|Tecnológico de Monterrey" | split: "," %}
+  {% assign institutions = "Stanford|Stanford University,BWH|Harvard Medical School,tum|Technical University of Munich,MCQST|MCQST,MIT nano|MIT.nano,Wyss|Wyss Institute,BIDMC|BIDMC,Tec de Monterrey|Tecnológico de Monterrey" | split: "," %}
 
 {% for institution in institutions %}
 {% assign item = institution | split: "|" %}
