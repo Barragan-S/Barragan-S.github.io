@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: M.S. in Bioengineering | Stanford University
+subtitle: Bioengineering M.S. Student | Stanford University
 
 profile:
   align: right
@@ -22,6 +22,26 @@ announcements:
 latest_posts:
   enabled: false
 ---
+
+<div style="margin: 10px 0 28px 0;">
+  <p style="font-size: 1.15rem; color: #4AA3FF; font-weight: 600; margin-bottom: 8px;">
+    Translational Bioengineering & Therapeutic Delivery
+  </p>
+
+  <p style="font-size: 1.05rem; line-height: 1.7; max-width: 780px; margin-bottom: 18px;">
+    I am a bioengineer and researcher interested in biomaterials, nanomedicine, molecular engineering, and therapeutic delivery systems with translational potential.
+  </p>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px;">
+    <a href="/projects/" style="background-color: #1F5FAF; color: white; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600;">
+      Explore Research
+    </a>
+
+    <a href="/cv/" style="background-color: #F28C28; color: white; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600;">
+      View CV
+    </a>
+  </div>
+</div>
 
 I am a Bioengineering M.S. student at Stanford University with a background in Nanotechnology Engineering from Tecnológico de Monterrey.
 
