@@ -70,7 +70,7 @@ Evaluation of vaccine-induced immune responses through immunological and virolog
 <div style="flex: 1; min-width: 0;">
 <h4 style="color: var(--global-theme-color); font-weight: 500;">In Vivo Studies &amp; Viral Load Quantification</h4>
 <p style="line-height: 1.8; margin-bottom: 0;">
-Contribution to preclinical research through animal handling, blood and tissue collection, and biological sample processing. I also performed viral load measurements supporting the evaluation of experimental vaccine candidates.
+Contribution to preclinical research through animal handling, blood and tissue collection, and biological sample processing. I also performed viral load measurements.
 </p>
 </div>
 </div>
