@@ -30,11 +30,79 @@ nav_order: 1
 {% endfor %}
 </div>
 
-## Additional Research Experience
+<h2 style="margin-top: 45px;">Additional Research Experiences</h2>
 
-- **Institute of Applied Nanotechnology (INA)** — Research and Development
-- **Tecnológico de Monterrey** — Core Lab Genomics
+<div style="width: 65px; height: 3px; background: #F28C28; margin: 20px 0;"></div>
 
-## Specialized Technical Training
+<div style="padding: 20px 0 25px; border-bottom: 1px solid var(--global-divider-color);">
 
-- **MIT.nano — Massachusetts Institute of Technology** — Micro/Nanofabrication Training
+<h4 style="color: var(--global-theme-color); font-weight: 500;">Core Genomics Laboratory</h4>
+
+<p style="font-weight: 500; margin-bottom: 6px;">Tecnológico de Monterrey · Mexico</p>
+
+<div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 15px; font-size: 0.9rem;">
+<span>Undergraduate Researcher | Dr. Alejandra Chávez Santoscoy</span>
+<span style="color: var(--global-hover-color);">September – December 2024</span>
+</div>
+
+<p style="line-height: 1.8;">
+Contributed to genomic studies of contemporary and ancestral plant specimens through DNA extraction and purification, PCR amplification, sequencing-library preparation, and Sanger sequencing and fragment-analysis workflows.
+</p>
+
+<p style="font-size: 0.85rem; color: var(--global-text-color-light); margin-bottom: 0;">
+Plant genomics · Molecular biology · DNA sequencing
+</p>
+
+</div>
+
+<div style="padding: 25px 0; border-bottom: 1px solid var(--global-divider-color);">
+
+<h4 style="color: var(--global-theme-color); font-weight: 500;">Institute of Applied Nanotechnology (INA)</h4>
+
+<p style="font-weight: 500; margin-bottom: 6px;">Mexico · Remote research collaboration</p>
+
+<div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 15px; font-size: 0.9rem;">
+<span>Research Student | Yosemik Arjuna</span>
+<span style="color: var(--global-hover-color);">January – April 2023</span>
+</div>
+
+<p style="line-height: 1.8;">
+Conducted literature-based research and proposed zinc oxide quantum-dot nanosystems for controlled drug delivery. Coordinated research directions with laboratory teammates and contributed to a technical report and conference poster.
+</p>
+
+<p style="border-left: 3px solid #F28C28; padding-left: 12px; margin: 18px 0;">
+<strong>Second Place — Research Poster Competition</strong><br>
+II State Congress of Science and Materials Engineering, 2023.
+</p>
+
+<p style="font-size: 0.85rem; color: var(--global-text-color-light); margin-bottom: 0;">
+Nanomedicine · Quantum dots · Controlled drug delivery
+</p>
+
+</div>
+
+<h2 style="margin-top: 45px;">Specialized Technical Training</h2>
+
+<div style="width: 65px; height: 3px; background: #F28C28; margin: 20px 0;"></div>
+
+<div style="padding: 20px 0 25px; border-bottom: 1px solid var(--global-divider-color);">
+
+<h4 style="color: var(--global-theme-color); font-weight: 500;">MIT.nano — NanoLab</h4>
+
+<p style="font-weight: 500; margin-bottom: 6px;">Massachusetts Institute of Technology</p>
+
+<div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 15px; font-size: 0.9rem;">
+<span>Microfabrication &amp; Cleanroom Training</span>
+<span style="color: var(--global-hover-color);">May 2024</span>
+</div>
+
+<p style="line-height: 1.8;">
+Completed a one-week, hands-on microfabrication course at MIT.nano, following completion of the online foundations module in April 2023.
+</p>
+
+<p style="font-size: 0.85rem; color: var(--global-text-color-light); margin-bottom: 0;">
+Microfabrication · Cleanroom practices · Nanotechnology
+</p>
+
+</div>
+
