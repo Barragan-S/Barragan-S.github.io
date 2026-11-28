@@ -3,7 +3,7 @@ layout: page
 title: Nanomedicine & Cancer Therapeutics
 description: Engineering nanocomposite therapeutic platforms for localized cancer treatment.
 institution: Harvard Medical School / BWH / Wyss Institute | Artzi Lab
-img: assets/img/harvard.png
+img: assets/img/BWH.png
 importance: 4
 category: research
 related_publications: false
