@@ -40,7 +40,7 @@ Currently, I conduct research in the Peter Yang Lab at Stanford University, wher
 - Regenerative medicine
 - Translational bioengineering
 
-### Research, Education & Training logos
+### Research, Education & Training
 
 <div style="clear: both; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin: 25px 0 35px;">
 
