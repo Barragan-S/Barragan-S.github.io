@@ -3,7 +3,7 @@ layout: page
 title: Quantum Sensing & Biological Applications
 description: Exploring quantum technologies at the interface of physics, nanotechnology, and biological systems.
 institution: Technical University of Munich / MCQST | Bucher Lab
-img: assets/img/mcqst.png
+img: assets/img/MCQST.png
 importance: 3
 category: research
 related_publications: false
