@@ -104,5 +104,10 @@ Currently, I conduct research in the Peter Yang Lab at Stanford University, wher
 - **MIT.nano — Massachusetts Institute of Technology**  
   Micro/Nanofabrication Training (2023–2024), including in-person laboratory training.
 
+<div style="clear: both; background: #142C46; color: #F5F7FA; border-radius: 12px; padding: 32px; margin: 40px 0; border-left: 5px solid #F28C28;">
+<p style="color: #FFB357; font-size: 0.85rem; font-weight: 600; letter-spacing: 2px;">MY RESEARCH VISION</p>
+<h2 style="color: #FFFFFF; font-weight: 600;">From scientific innovation to accessible therapeutics.</h2>
+<p style="color: #D8E2EC; font-size: 1.05rem; line-height: 1.8;">My long-term goal is to develop innovative therapeutic technologies that bridge the gap between scientific discovery and clinical translation, with accessibility considered from the earliest stages of development.</p>
+<p style="color: #FFB357; margin-bottom: 0; font-weight: 500;">Innovation &nbsp; · &nbsp; Clinical Translation &nbsp; · &nbsp; Health Equity</p>
+</div>
 
-My long-term goal is to contribute to the development of innovative therapeutic technologies that are not only scientifically impactful but also clinically relevant and accessible.
