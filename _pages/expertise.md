@@ -1,44 +1,72 @@
 ---
 layout: page
-title: Expertise
+title: Technical Expertise
 permalink: /expertise/
-description: Experimental and engineering capabilities across multiple scientific disciplines.
+description: Experimental and computational experience across bioengineering, nanotechnology, and molecular sciences.
 nav: true
 nav_order: 5
 ---
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 20px; margin: 30px 0;">
+<div style="width: 65px; height: 3px; background: #F28C28; margin: 25px 0;"></div>
 
-{% assign fields = "flask|Biomaterials & Drug Delivery|Polymeric nanoparticles,Polymeric micelles,Lipid nanoparticles,Injectable hydrogels,Drug encapsulation,Controlled release,Microencapsulation,Lyophilization;dna|Molecular Biology & Genetic Engineering|Molecular cloning,Gibson assembly,Site-directed mutagenesis,PCR and qPCR,DNA purification and linearization,In vitro transcription,mRNA production;shield-alt|Immunology & Biological Evaluation|Mammalian cell culture,ELISA,Viral neutralization assays,Cell-based assays,Preclinical research;microscope|Materials Characterization|Dynamic light scattering (DLS),Scanning electron microscopy (SEM),Rheology,FTIR,TGA,Physicochemical characterization;microchip|Microfabrication & Emerging Technologies|Microfluidics,Micro/nanofabrication,Cleanroom training,Quantum sensing;chart-line|Experimental Design & Data Analysis|Experimental design,Statistical analysis,Experimental optimization,Quantitative characterization,Scientific data visualization" | split: ";" %}
+{% assign expertise = "Biomaterials &amp; Therapeutic Delivery|Polymeric nanoparticle synthesis and formulation;Lipid nanoparticle encapsulation;Injectable hydrogel development;Drug encapsulation and controlled release;Microencapsulation;Lyophilization#Materials Characterization|Dynamic light scattering (DLS);Oscillatory rheometry;Scanning electron microscopy (SEM);UV–Vis absorption and fluorescence spectroscopy;Inductively coupled plasma optical emission spectroscopy (ICP-OES);Fourier-transform infrared spectroscopy (FTIR);Thermogravimetric analysis (TGA)#Molecular Biology &amp; mRNA Therapeutics|DNA cloning and Gibson assembly;Polymerase chain reaction (PCR);Bacterial transformation;Plasmid preparation (miniprep and maxiprep);DNA extraction, purification, and linearization;In vitro transcription (IVT);Nucleic acid quality control;Sequencing-library preparation#Cell Biology, Virology &amp; Immunology|Mammalian cell culture;MTS cell-viability assays;Enzyme-linked immunosorbent assay (ELISA);Viral neutralization assays;Plaque and focus-forming assays;HIV pseudovirus production;Viral titration and viral-load quantification#In Vivo Research|Animal handling and immunization;Blood and tissue collection;Biological sample processing#Microfabrication &amp; Quantum Sensing|Hands-on microfabrication training at MIT.nano;Cleanroom practices;NV-center quantum sensing;Microwave pulse parameter optimization;Surface coatings for cell adhesion#Computational Tools|Python;MATLAB (basic);COMSOL Multiphysics (basic)" | split: "#" %}
 
-{% for field in fields %}
-{% assign item = field | split: "|" %}
-{% assign skills = item[2] | split: "," %}
+{% for section in expertise %}
+{% assign item = section | split: "|" %}
+{% assign skills = item[1] | split: ";" %}
 
-<div style="background: var(--global-card-bg-color); border: 1px solid var(--global-divider-color); border-top: 3px solid #F28C28; border-radius: 10px; padding: 24px;">
+<div style="display: flex; gap: 22px; padding: 28px 0; border-bottom: 1px solid var(--global-divider-color);">
 
-<i class="fas fa-{{ item[0] }}" style="font-size: 28px; color: #F28C28; margin-bottom: 15px;"></i>
+<div style="color: #D97720; font-size: 1.4rem; font-weight: 300; min-width: 28px;">
+{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}
+</div>
 
-<h3 style="color: var(--global-theme-color); font-size: 1.25rem; font-weight: 600;">
-{{ item[1] }}
-</h3>
+<div style="flex: 1; min-width: 0;">
 
-<ul style="padding-left: 20px; line-height: 1.9; margin-bottom: 0;">
+<h4 style="color: var(--global-theme-color); font-weight: 500; margin-bottom: 20px;">
+{{ item[0] }}
+</h4>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); column-gap: 25px; row-gap: 12px;">
 
 {% for skill in skills %}
-<li>{{ skill }}</li>
-{% endfor %}
 
-</ul>
-
+<div style="display: flex; align-items: baseline; gap: 10px;">
+<span style="color: #F28C28; font-size: 0.85rem;">•</span>
+<span style="font-size: 0.95rem; line-height: 1.7;">{{ skill }}</span>
 </div>
 
 {% endfor %}
 
 </div>
 
-## Specialized Technical Training
+</div>
 
-- **MIT.nano** — Micro/Nanofabrication
-- **Stanford Nano Shared Facilities** — Materials Characterization
-- **Beth Israel Deaconess Medical Center** — Biosafety Training
+</div>
+
+{% endfor %}
+
+<h2 style="margin-top: 40px;">Languages</h2>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 25px; margin: 25px 0;">
+
+<div>
+<h5 style="color: var(--global-theme-color); font-weight: 500;">Spanish</h5>
+<p>Native</p>
+</div>
+
+<div>
+<h5 style="color: var(--global-theme-color); font-weight: 500;">English</h5>
+<p>C1 — Advanced</p>
+</div>
+
+<div>
+<h5 style="color: var(--global-theme-color); font-weight: 500;">German</h5>
+<p>B1 — Intermediate</p>
+</div>
+
+</div>
+
+<div style="border-top: 1px solid var(--global-divider-color); margin-top: 35px; padding-top: 20px;">
+<a href="{{ '/projects/' | relative_url }}">Explore my research experiences →</a>
+</div>
