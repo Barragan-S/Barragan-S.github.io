@@ -2,14 +2,11 @@
 layout: page
 title: Gallery
 permalink: /gallery/
-description: Moments from my academic, scientific, and international experiences.
+description: A collection of moments from my research, scientific training, and academic journey across different institutions and countries.
 nav: true
 nav_order: 6
 ---
 
-## Beyond the Lab
-
-A collection of moments from my research, scientific training, and academic journey across different institutions and countries.
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 24px; margin: 30px 0;">
 {% assign photos = site.static_files | sort: "name" %}
