@@ -3,7 +3,7 @@ layout: page
 title: mRNA Vaccines & Molecular Engineering
 description: Development and evaluation of vaccine platforms for infectious diseases.
 institution: Harvard Medical School / BIDMC | Barouch Lab
-img: assets/img/bidmc.png
+img: assets/img/BIDMC.png
 importance: 2
 category: research
 related_publications: false
