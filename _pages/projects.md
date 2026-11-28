@@ -11,7 +11,7 @@ nav_order: 1
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); max-width: 1050px; gap: 24px; margin: 30px auto;">
 {% assign research = site.projects | where: "category", "research" | sort: "importance" %}
-{% assign dates = "2025–Present,2026,2024,2023–2024" | split: "," %}
+{% assign dates = "2025–Present,2026,2023-2024,2024" | split: "," %}
 {% for project in research %}
 <div style="background: var(--global-card-bg-color); border: 1px solid var(--global-divider-color); border-top: 4px solid #F28C28; border-radius: 12px; overflow: hidden;">
 <a href="{{ project.url | relative_url }}" style="color: inherit; text-decoration: none; display: block;">
