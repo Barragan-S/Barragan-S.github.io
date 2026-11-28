@@ -77,7 +77,6 @@ Co-development of injectable hydrogel formulations for localized antibiotic deli
 <li>Drug encapsulation</li>
 <li>Controlled-release studies</li>
 <li>Injectable hydrogel formulation</li>
-<li>Lyophilization</li>
 </ul>
 </div>
 
