@@ -7,58 +7,37 @@ nav: true
 nav_order: 5
 ---
 
-## Biomaterials & Drug Delivery
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 20px; margin: 30px 0;">
 
-- Polymeric nanoparticles and micelles
-- Lipid nanoparticles (LNPs)
-- Injectable hydrogels
-- Drug encapsulation and controlled release
-- Microencapsulation
-- Biomaterial formulation and optimization
-- Lyophilization
+{% assign fields = "flask|Biomaterials & Drug Delivery|Polymeric nanoparticles,Polymeric micelles,Lipid nanoparticles,Injectable hydrogels,Drug encapsulation,Controlled release,Microencapsulation,Lyophilization;dna|Molecular Biology & Genetic Engineering|Molecular cloning,Gibson assembly,Site-directed mutagenesis,PCR and qPCR,DNA purification and linearization,In vitro transcription,mRNA production;shield-alt|Immunology & Biological Evaluation|Mammalian cell culture,ELISA,Viral neutralization assays,Cell-based assays,Preclinical research;microscope|Materials Characterization|Dynamic light scattering (DLS),Scanning electron microscopy (SEM),Rheology,FTIR,TGA,Physicochemical characterization;microchip|Microfabrication & Emerging Technologies|Microfluidics,Micro/nanofabrication,Cleanroom training,Quantum sensing;chart-line|Experimental Design & Data Analysis|Experimental design,Statistical analysis,Experimental optimization,Quantitative characterization,Scientific data visualization" | split: ";" %}
 
-## Molecular Biology & Genetic Engineering
+{% for field in fields %}
+{% assign item = field | split: "|" %}
+{% assign skills = item[2] | split: "," %}
 
-- Molecular cloning
-- Gibson assembly
-- Site-directed mutagenesis
-- PCR and quantitative PCR
-- DNA purification and linearization
-- In vitro transcription
-- mRNA production and characterization
+<div style="background: var(--global-card-bg-color); border: 1px solid var(--global-divider-color); border-top: 3px solid #F28C28; border-radius: 10px; padding: 24px;">
 
-## Immunology & Biological Evaluation
+<i class="fas fa-{{ item[0] }}" style="font-size: 28px; color: #F28C28; margin-bottom: 15px;"></i>
 
-- Mammalian cell culture
-- ELISA
-- Viral neutralization assays
-- Cell-based assays
-- Preclinical research
+<h3 style="color: var(--global-theme-color); font-size: 1.25rem; font-weight: 600;">
+{{ item[1] }}
+</h3>
 
-## Materials Characterization
+<ul style="padding-left: 20px; line-height: 1.9; margin-bottom: 0;">
 
-- Dynamic light scattering (DLS)
-- Scanning electron microscopy (SEM)
-- Rheological characterization
-- Fourier-transform infrared spectroscopy (FTIR)
-- Thermogravimetric analysis (TGA)
-- Physicochemical characterization
+{% for skill in skills %}
+<li>{{ skill }}</li>
+{% endfor %}
 
-## Micro/Nanofabrication & Emerging Technologies
+</ul>
 
-- Microfluidics
-- Cleanroom training
-- Micro/nanofabrication
-- Quantum sensing
+</div>
 
-## Experimental Design & Data Analysis
+{% endfor %}
 
-- Experimental design and optimization
-- Statistical analysis
-- Quantitative characterization
-- Scientific data visualization
+</div>
 
-## Specialized Training
+## Specialized Technical Training
 
 - **MIT.nano** — Micro/Nanofabrication
 - **Stanford Nano Shared Facilities** — Materials Characterization
