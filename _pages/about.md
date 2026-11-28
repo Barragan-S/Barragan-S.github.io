@@ -29,7 +29,7 @@ latest_posts:
   </p>
 
   <p style="font-size: 1.05rem; line-height: 1.7; max-width: 780px; margin-bottom: 18px;">
-    I am a bioengineer and researcher interested in biomaterials, nanomedicine, molecular engineering, and therapeutic delivery systems with translational potential.
+    I am a Bioengineering M.S. student at Stanford University with a background in Nanotechnology Engineering from Tecnológico de Monterrey.
   </p>
 
   <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px;">
@@ -43,7 +43,7 @@ latest_posts:
   </div>
 </div>
 
-I am a Bioengineering M.S. student at Stanford University with a background in Nanotechnology Engineering from Tecnológico de Monterrey.
+
 
 My research interests lie at the intersection of biomaterials, nanotechnology, molecular engineering, and translational medicine. I am particularly interested in developing therapeutic delivery platforms that overcome physiological barriers and improve therapeutic efficacy, stability, scalability, and accessibility.
 
@@ -78,31 +78,6 @@ Currently, I conduct research in the Peter Yang Lab at Stanford University, wher
 
 </div>
 
-
-
-### Research Experience
-
-- **Stanford University** — Peter Yang Lab  
-  Biomaterials, therapeutic delivery, and regenerative medicine.
-
-- **Harvard Medical School / Beth Israel Deaconess Medical Center** — Barouch Lab  
-  mRNA vaccine development, molecular engineering, and immunology.
-
-- **Technical University of Munich / Munich Center for Quantum Science and Technology (MCQST)** — Bucher Lab  
-  Quantum sensing for biological applications.
-
-- **Harvard Medical School / Brigham and Women's Hospital / Wyss Institute** — Artzi Lab  
-  Nanocomposite therapeutic platforms for cancer treatment.
-
-#### Additional Research Experience
-
-- **Tecnológico de Monterrey** — Core Lab Genomics
-- **Institute of Applied Nanotechnology (INA)** — Research and Development Department
-
-#### Specialized Technical Training
-
-- **MIT.nano — Massachusetts Institute of Technology**  
-  Micro/Nanofabrication Training (2023–2024), including in-person laboratory training.
 
 <div style="clear: both; background: #142C46; color: #F5F7FA; border-radius: 12px; padding: 32px; margin: 40px 0; border-left: 5px solid #F28C28;">
 <p style="color: #FFB357; font-size: 0.85rem; font-weight: 600; letter-spacing: 2px;">MY RESEARCH VISION</p>
