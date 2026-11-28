@@ -70,11 +70,6 @@ Plant genomics · Molecular biology · DNA sequencing
 Conducted literature-based research and proposed zinc oxide quantum-dot nanosystems for controlled drug delivery. Coordinated research directions with laboratory teammates and contributed to a technical report and conference poster.
 </p>
 
-<p style="border-left: 3px solid #F28C28; padding-left: 12px; margin: 18px 0;">
-<strong>Second Place — Research Poster Competition</strong><br>
-II State Congress of Science and Materials Engineering, 2023.
-</p>
-
 <p style="font-size: 0.85rem; color: var(--global-text-color-light); margin-bottom: 0;">
 Nanomedicine · Quantum dots · Controlled drug delivery
 </p>
@@ -106,3 +101,72 @@ Microfabrication · Cleanroom practices · Nanotechnology
 
 </div>
 
+<h2 style="margin-top: 45px;">Scientific Presentations</h2>
+
+<div style="width: 65px; height: 3px; background: #F28C28; margin: 20px 0;"></div>
+
+<h4 style="margin-top: 25px;">Conference &amp; Symposium Presentations</h4>
+
+{% assign presentations = "NOV 2024|Self-Healing Coatings by Microencapsulation for Maximum Durability|24th Expo Ingenierías|Tecnológico de Monterrey · Monterrey, Mexico;AUG 2024|Heat Management in Single-Cell Analysis Using NV-Center Quantum Sensing|MCQST Summer Bachelor Program Symposium|Munich, Germany;JUN 2023|Hydrogels for Water Retention in Agriculture Using Nanotechnology|21st Expo Ingenierías|Tecnológico de Monterrey · Monterrey, Mexico;MAR 2023|Design of Zinc Oxide Quantum-Dot Nanosystems for Controlled Drug Release|II State Congress of Science and Materials Engineering|Tultitlán, Mexico" | split: ";" %}
+
+{% for presentation in presentations %}
+{% assign item = presentation | split: "|" %}
+
+<div style="display: flex; gap: 22px; padding: 25px 0; border-bottom: 1px solid var(--global-divider-color);">
+
+<div style="width: 65px; flex-shrink: 0; color: #D97720; font-size: 0.8rem; font-weight: 600; padding-top: 4px;">
+{{ item[0] }}
+</div>
+
+<div style="flex: 1; min-width: 0;">
+
+<h5 style="color: var(--global-theme-color); font-weight: 500;">
+{{ item[1] }}
+</h5>
+
+<p style="margin-bottom: 4px;">
+{{ item[2] }}
+</p>
+
+<p style="font-size: 0.9rem; margin-bottom: 5px;">
+{{ item[3] }}
+</p>
+
+<p style="font-size: 0.85rem; font-style: italic; margin-bottom: 0;">
+{% if item[0] == "MAR 2023" %}
+Poster contribution (co-author)
+{% else %}
+Poster presentation
+{% endif %}
+</p>
+
+</div>
+</div>
+
+{% endfor %}
+
+<h4 style="margin-top: 35px;">Research Group Presentations</h4>
+
+<div style="padding: 20px 0;">
+
+<h5 style="color: var(--global-theme-color); font-weight: 500;">
+Peter Yang Lab | Stanford University
+</h5>
+
+<p style="color: var(--global-hover-color); font-size: 0.9rem;">
+September 2025 – Present
+</p>
+
+<p style="line-height: 1.8;">
+Regular oral presentations of research progress and experimental findings, approximately twice per academic quarter.
+</p>
+
+<p>Topics include:</p>
+
+<ul style="line-height: 1.9;">
+<li>Polymeric nanoparticle formulation and characterization</li>
+<li>Drug encapsulation and controlled release</li>
+<li>Injectable hydrogel development and characterization</li>
+</ul>
+
+</div>
