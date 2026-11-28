@@ -3,7 +3,7 @@ layout: page
 title: Biomaterials & Therapeutic Delivery
 description: Engineering nanoparticle and hydrogel-based platforms for localized therapeutic delivery and tissue regeneration.
 institution: Stanford University | Peter Yang Lab
-img: assets/img/stanford.png
+img: assets/img/Stanford.png
 importance: 1
 category: research
 related_publications: false
