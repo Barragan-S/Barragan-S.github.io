@@ -42,18 +42,19 @@ Currently, I conduct research in the Peter Yang Lab at Stanford University, wher
 
 ### Research, Education & Training
 
-<div style="clear: both; display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 20px; align-items: center; margin: 25px 0 35px 0;">
 
-  {% assign institutions = "Stanford|Stanford University,BWH|Harvard Medical School,tum|Technical University of Munich,MCQST|MCQST,MIT nano|MIT.nano,Wyss|Wyss Institute,BIDMC|BIDMC,Tec de Monterrey|Tecnológico de Monterrey" | split: "," %}
+<div class="institution-grid">
+
+  {% assign institutions = "Stanford|Stanford University,BWH|Harvard Medical School,tum|Technical University of Munich,MCQST|MCQST,MIT nano|MIT.nano,wyss|Wyss Institute,BIDMC|BIDMC,Ted de Monterrey|Tecnológico de Monterrey" | split: "," %}
 
   {% for institution in institutions %}
     {% assign item = institution | split: "|" %}
     {% assign path = "/assets/img/" | append: item[0] | append: ".png" %}
     {% assign logo = site.static_files | where: "path", path | first %}
 
-    <div style="text-align: center; padding: 12px;">
+    <div class="institution-card">
       {% if logo %}
-        <img src="{{ path | relative_url }}" alt="{{ item[1] }}" style="width: 100%; max-width: 160px; height: 65px; object-fit: contain; background: white; padding: 8px; border-radius: 5px;">
+        <img src="{{ path | relative_url }}" alt="{{ item[1] }}">
       {% else %}
         <strong>{{ item[1] }}</strong>
       {% endif %}
