@@ -40,29 +40,25 @@ Currently, I conduct research in the Peter Yang Lab at Stanford University, wher
 - Regenerative medicine
 - Translational bioengineering
 
-### Research, Education & Training
+### Research, Education & Training logos
 
-
-<div class="institution-grid">
+<div style="clear: both; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin: 25px 0 35px;">
 
   {% assign institutions = "Stanford|Stanford University,BWH|Harvard Medical School,tum|Technical University of Munich,MCQST|MCQST,MIT nano|MIT.nano,wyss|Wyss Institute,BIDMC|BIDMC,Ted de Monterrey|Tecnológico de Monterrey" | split: "," %}
 
-  {% for institution in institutions %}
-    {% assign item = institution | split: "|" %}
-    {% assign path = "/assets/img/" | append: item[0] | append: ".png" %}
-    {% assign logo = site.static_files | where: "path", path | first %}
+{% for institution in institutions %}
+{% assign item = institution | split: "|" %}
+{% assign path = "/assets/img/" | append: item[0] | append: ".png" %}
 
-    <div class="institution-card">
-      {% if logo %}
-        <img src="{{ path | relative_url }}" alt="{{ item[1] }}">
-      {% else %}
-        <strong>{{ item[1] }}</strong>
-      {% endif %}
-    </div>
+<div style="flex: 1 1 22%; min-width: 130px; max-width: 220px; height: 105px; background: white; border-radius: 8px; padding: 8px; display: flex; align-items: center; justify-content: center; box-sizing: border-box;">
+<img src="{{ path | relative_url }}" alt="{{ item[1] }}" style="width: 100%; height: 100%; max-height: 89px; object-fit: contain;">
+</div>
 
-  {% endfor %}
+{% endfor %}
 
 </div>
+
+
 
 ### Research Experience
 
