@@ -6,7 +6,7 @@ subtitle: M.S. in Bioengineering | Stanford University
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: Santiago.jpg
   image_circular: false
   more_info: >
     <p>Stanford University</p>
