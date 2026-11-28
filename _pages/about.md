@@ -1,34 +1,68 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: M.S. in Bioengineering | Stanford University
 
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Stanford University</p>
+    <p>Department of Bioengineering</p>
+    <p>California, United States</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false
+social: false
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am a Bioengineering M.S. student at Stanford University with a background in Nanotechnology Engineering from Tecnológico de Monterrey.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+My research interests lie at the intersection of biomaterials, nanotechnology, molecular engineering, and translational medicine. I am particularly interested in developing therapeutic delivery platforms that overcome physiological barriers and improve therapeutic efficacy, stability, scalability, and accessibility.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+My research experience spans academic institutions in Mexico, the United States, and Germany, encompassing polymeric nanoparticles, injectable hydrogels, cancer therapeutics, mRNA vaccines, and molecular biology.
+
+Currently, I conduct research in the Peter Yang Lab at Stanford University, where I focus on engineering biomaterial-based platforms for localized therapeutic delivery and tissue regeneration.
+
+### Research Interests
+
+- Biomaterials and nanomedicine
+- Controlled and targeted drug delivery
+- Stimuli-responsive therapeutic platforms
+- Gene delivery and mRNA therapeutics
+- Regenerative medicine
+- Translational bioengineering
+
+### Research Experience
+
+- **Stanford University** — Peter Yang Lab  
+  Biomaterials, therapeutic delivery, and regenerative medicine.
+
+- **Harvard Medical School / Beth Israel Deaconess Medical Center** — Barouch Lab  
+  mRNA vaccine development, molecular engineering, and immunology.
+
+- **Technical University of Munich / Munich Center for Quantum Science and Technology (MCQST)** — Bucher Lab  
+  Quantum sensing for biological applications.
+
+- **Harvard Medical School / Brigham and Women's Hospital / Wyss Institute** — Artzi Lab  
+  Nanocomposite therapeutic platforms for cancer treatment.
+
+#### Additional Research Experience
+
+- **Tecnológico de Monterrey** — Core Lab Genomics
+- **Institute of Applied Nanotechnology (INA)** — Research and Development Department
+
+#### Specialized Technical Training
+
+- **MIT.nano — Massachusetts Institute of Technology**  
+  Micro/Nanofabrication Training (2023–2024), including in-person laboratory training.
+
+
+My long-term goal is to contribute to the development of innovative therapeutic technologies that are not only scientifically impactful but also clinically relevant and accessible.
