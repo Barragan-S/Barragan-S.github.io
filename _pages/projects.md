@@ -7,43 +7,52 @@ nav: true
 nav_order: 1
 ---
 
-<style>
-  .research-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
-    margin: 30px 0;
-  }
+## Selected Research Experiences
 
-  .research-card {
-    border: 1px solid var(--global-divider-color, #888);
-    border-radius: 10px;
-    overflow: hidden;
-    transition: transform 0.2s ease;
-  }
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; margin: 30px 0;">
 
-  .research-card:hover {
-    transform: translateY(-4px);
-  }
+{% assign research = site.projects | where: "category", "research" | sort: "importance" %}
 
-  .research-card img {
-    width: 100%;
-    height: 190px;
-    object-fit: contain;
-    background: white;
-    padding: 20px;
-  }
+{% for project in research %}
 
-  .research-card-content {
-    padding: 20px;
-  }
+<div style="background: var(--global-card-bg-color); border: 1px solid var(--global-divider-color); border-top: 4px solid #F28C28; border-radius: 12px; overflow: hidden;">
 
-  @media (max-width: 600px) {
-    .research-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-</style>
+<a href="{{ project.url | relative_url }}" style="color: inherit; text-decoration: none; display: block;">
+
+{% if project.img %}
+<div style="background: #FFFFFF; height: 160px; padding: 20px; display: flex; align-items: center; justify-content: center;">
+<img src="{{ project.img | relative_url }}" alt="{{ project.institution }}" style="width: 100%; height: 120px; object-fit: contain;">
+</div>
+{% endif %}
+
+<div style="padding: 22px;">
+
+<p style="font-size: 0.85rem; color: var(--global-theme-color); font-weight: 600; margin-bottom: 8px;">
+{{ project.institution }}
+</p>
+
+<h3 style="font-size: 1.3rem; font-weight: 600; margin-bottom: 12px;">
+{{ project.title }}
+</h3>
+
+<p style="font-size: 0.95rem; line-height: 1.6;">
+{{ project.description }}
+</p>
+
+<span style="color: #D97720; font-weight: 600;">
+Explore research →
+</span>
+
+</div>
+
+</a>
+
+</div>
+
+{% endfor %}
+
+</div>
+
 
 ## Selected Research Experiences
 
