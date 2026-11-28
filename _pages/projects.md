@@ -77,3 +77,34 @@ nav_order: 1
 ## Specialized Technical Training
 
 - **MIT.nano — Massachusetts Institute of Technology** — Micro/Nanofabrication Training
+
+## Academic & Research Journey
+
+<div style="border-left: 2px solid var(--global-theme-color); padding-left: 24px; margin: 30px 0;">
+
+<h4>2026 | Boston, United States</h4>
+<strong>Harvard Medical School / BIDMC — Barouch Lab</strong>
+<p>Vaccine development, molecular engineering, and immunology.</p>
+
+<h4>2025–Present | Stanford, United States</h4>
+<strong>Stanford University — Yang Lab</strong>
+<p>M.S. in Bioengineering and research in biomaterials and therapeutic delivery.</p>
+
+<h4>2024 | Munich, Germany</h4>
+<strong>Technical University of Munich / MCQST — Bucher Lab</strong>
+<p>Quantum sensing and biological applications.</p>
+
+<h4>2024 | Cambridge, United States</h4>
+<strong>MIT.nano</strong>
+<p>Hands-on microfabrication and cleanroom training.</p>
+
+<h4>2023–2024 | Boston, United States</h4>
+<strong>Harvard Medical School / BWH / Wyss Institute — Artzi Lab</strong>
+<p>Nanocomposite therapeutic platforms for cancer treatment.</p>
+
+<h4>2020–2024 | Mexico</h4>
+<strong>Tecnológico de Monterrey</strong>
+<p>B.S. in Nanotechnology Engineering, with additional research experience at INA (2023) and Core Lab Genomics (2024).</p>
+
+</div>
+
